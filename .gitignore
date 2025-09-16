@@ -1,0 +1,18 @@
+# Java / Maven
+target/
+!.mvn/wrapper/maven-wrapper.jar
+*.iml
+*.log
+
+# IDE
+.idea/
+.vscode/
+.project
+.classpath
+.settings/
+
+# OS
+.DS_Store
+
+# Docker
+docker-data/

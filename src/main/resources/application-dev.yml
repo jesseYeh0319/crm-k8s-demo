@@ -1,0 +1,21 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/crm
+    username: crm
+    password: crm
+    hikari:
+      maximum-pool-size: 10
+      minimum-idle: 2
+  jpa:
+    hibernate:
+      ddl-auto: update   # Day1 先用 update 方便開發；之後可改成 validate + Flyway
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+        format_sql: true
+        jdbc:
+          time_zone: UTC
+
+# 若未來加上 CORS/前端位址，可在此放行
+# cors:
+#   allowed-origins: http://localhost:5173
